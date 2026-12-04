@@ -4339,6 +4339,16 @@
         "md5": "8a77b4e7c09046bb4a580e109fbdb0a9",
         "size": 4745928
     },
+    "mame/kinst.zip": {
+        "fullpath": "mame/kinst.zip",
+        "md5": "4bb48f2ea2091e45b6f14cf3689b7986",
+        "size": 5843251
+    },
+    "mame/kinst2.zip": {
+        "fullpath": "mame/kinst2.zip",
+        "md5": "d20251e2d55f397d210199a632286c65",
+        "size": 7479079
+    },
     "mame/kiwames.zip": {
         "fullpath": "mame/kiwames.zip",
         "md5": "1fab9605f9cabd2c776e206203885666",
