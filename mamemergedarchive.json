@@ -1759,6 +1759,11 @@
         "md5": "83bc0fcf1ee56493a1cdeb0946748a2d",
         "size": 750759
     },
+    "mame/acrobatm.zip": {
+        "fullpath": "mame/acrobatm.zip",
+        "md5": "a1b03e77dda773dd5e10a39e73abe5a9",
+        "size": 2178082
+    },
     "mame/actfancr.zip": {
         "fullpath": "mame/actfancr.zip",
         "md5": "59c09ac85d4f327710ff470ea6cef369",
@@ -1783,6 +1788,11 @@
         "fullpath": "mame/airass.zip",
         "md5": "beb36fd02826c636dd9cbf234ac63715",
         "size": 6131043
+    },
+    "mame/airattck.zip": {
+        "fullpath": "mame/airattck.zip",
+        "md5": "cd9b4ea670b54245af903294392f3da0",
+        "size": 1114452
     },
     "mame/airduel.zip": {
         "fullpath": "mame/airduel.zip",
@@ -1893,6 +1903,11 @@
         "fullpath": "mame/arbalest.zip",
         "md5": "6d123edc111d55a78d79cd68e06ab05f",
         "size": 2099871
+    },
+    "mame/arcadian.zip": {
+        "fullpath": "mame/arcadian.zip",
+        "md5": "5d8720bd721a37d9f5dca2919884211c",
+        "size": 6765435
     },
     "mame/arescue.zip": {
         "fullpath": "mame/arescue.zip",
@@ -2184,10 +2199,20 @@
         "md5": "d105d78fc89f56ba5cbb9fad97be1b32",
         "size": 1154892
     },
+    "mame/bioship.zip": {
+        "fullpath": "mame/bioship.zip",
+        "md5": "88a1325f7bb123f83742c711d8d9102a",
+        "size": 1456059
+    },
     "mame/birdiy.zip": {
         "fullpath": "mame/birdiy.zip",
         "md5": "142e5b1014d2fd3767066e0b99154a1b",
         "size": 18617
+    },
+    "mame/bjtwin.zip": {
+        "fullpath": "mame/bjtwin.zip",
+        "md5": "1fa4a4e9bc7a36491167d85cdcf56c6d",
+        "size": 5518505
     },
     "mame/blaster.zip": {
         "fullpath": "mame/blaster.zip",
@@ -2258,6 +2283,11 @@
         "fullpath": "mame/blstroid.zip",
         "md5": "358500eb430d403d9e5f5da2e500143f",
         "size": 1100684
+    },
+    "mame/blswhstl.zip": {
+        "fullpath": "mame/blswhstl.zip",
+        "md5": "4886479b2f403b4a293f961da8aba310",
+        "size": 2037057
     },
     "mame/blueprnt.zip": {
         "fullpath": "mame/blueprnt.zip",
@@ -2358,6 +2388,11 @@
         "fullpath": "mame/bubbles.zip",
         "md5": "5f06a97a0e501d16b5a44d28b5355b2b",
         "size": 93754
+    },
+    "mame/bubl2000.zip": {
+        "fullpath": "mame/bubl2000.zip",
+        "md5": "938044b103f8eeb0be5d33ee1ca00b75",
+        "size": 8060974
     },
     "mame/bublbobl.zip": {
         "fullpath": "mame/bublbobl.zip",
@@ -3199,6 +3234,11 @@
         "md5": "4645be7ca26d2f8538a0a1a67b41f887",
         "size": 614632
     },
+    "mame/dolmen.zip": {
+        "fullpath": "mame/dolmen.zip",
+        "md5": "5fcb3c854bc79d3fde9bc1b16ced3d4c",
+        "size": 953455
+    },
     "mame/domino.zip": {
         "fullpath": "mame/domino.zip",
         "md5": "cd5b5e54ef59a32cdb01a2628c76edae",
@@ -3824,6 +3864,11 @@
         "md5": "6978f77a5104e9f28d068bce05829d81",
         "size": 31466027
     },
+    "mame/grdnstrm.zip": {
+        "fullpath": "mame/grdnstrm.zip",
+        "md5": "a97dab36bd064292217e070dc19e26a3",
+        "size": 6118736
+    },
     "mame/gridiron.zip": {
         "fullpath": "mame/gridiron.zip",
         "md5": "11b1118ef4c2bb275ab44f3d1a241ccc",
@@ -3884,6 +3929,11 @@
         "md5": "6c358186ab8e29df20d7876314d06cbc",
         "size": 2383092
     },
+    "mame/gunnail.zip": {
+        "fullpath": "mame/gunnail.zip",
+        "md5": "9917e0ff3c0f6ba075ea86dc03b8d169",
+        "size": 3332732
+    },
     "mame/gunsmoke.zip": {
         "fullpath": "mame/gunsmoke.zip",
         "md5": "a9012529a84c53dc019e9d1fee1ad3ce",
@@ -3913,6 +3963,11 @@
         "fullpath": "mame/gyruss.zip",
         "md5": "1a82e6dcfc2563ab27e6f2e3129dc429",
         "size": 85756
+    },
+    "mame/hachamf.zip": {
+        "fullpath": "mame/hachamf.zip",
+        "md5": "d94fd7b0a2a3bb1904dd93ea66d50e27",
+        "size": 2662604
     },
     "mame/hachoo.zip": {
         "fullpath": "mame/hachoo.zip",
@@ -4369,6 +4424,11 @@
         "md5": "52cca577e7aad409817b231c3a284725",
         "size": 7793713
     },
+    "mame/konamigt.zip": {
+        "fullpath": "mame/konamigt.zip",
+        "md5": "7f7c664f5f1124ea9c06d9d7ae84702b",
+        "size": 178595
+    },
     "mame/konek.zip": {
         "fullpath": "mame/konek.zip",
         "md5": "c7fb11bfc778aa674eec8ab3fd729f0f",
@@ -4564,6 +4624,16 @@
         "md5": "85acc9f821889ecf68c33af6377cbf47",
         "size": 567343
     },
+    "mame/macross.zip": {
+        "fullpath": "mame/macross.zip",
+        "md5": "9686eb719e422ce50dbc073a9854defc",
+        "size": 4983748
+    },
+    "mame/macross2.zip": {
+        "fullpath": "mame/macross2.zip",
+        "md5": "4ad0a84b21455db7cbaf7fbdc1c059b0",
+        "size": 3996994
+    },
     "mame/magerror.zip": {
         "fullpath": "mame/magerror.zip",
         "md5": "c6b61974c7534970034de0bc8500b156",
@@ -4584,10 +4654,20 @@
         "md5": "a8ab4ac122219b7cc2434c7c7f1d58a1",
         "size": 2624257
     },
+    "mame/mangchi.zip": {
+        "fullpath": "mame/mangchi.zip",
+        "md5": "d0476937f70d34b131fec7268130b602",
+        "size": 506165
+    },
     "mame/maniach.zip": {
         "fullpath": "mame/maniach.zip",
         "md5": "7de553c5faa4393c04df6d857190abe8",
         "size": 294919
+    },
+    "mame/manybloc.zip": {
+        "fullpath": "mame/manybloc.zip",
+        "md5": "87eb55795e4a6602b4a211965a1cfaf0",
+        "size": 569634
     },
     "mame/mappy.zip": {
         "fullpath": "mame/mappy.zip",
@@ -4894,6 +4974,11 @@
         "md5": "b7d24d990caa9d2006258a6057225d50",
         "size": 4125709
     },
+    "mame/mustang.zip": {
+        "fullpath": "mame/mustang.zip",
+        "md5": "84f446c3c0e14c9038affe5e81080477",
+        "size": 2093054
+    },
     "mame/mutantf.zip": {
         "fullpath": "mame/mutantf.zip",
         "md5": "5b77ae9ddc24a33526775df6dc077d2d",
@@ -5048,6 +5133,11 @@
         "fullpath": "mame/nomnlnd.zip",
         "md5": "9693c73538548517467166426f5badb2",
         "size": 22261
+    },
+    "mame/nouryoku.zip": {
+        "fullpath": "mame/nouryoku.zip",
+        "md5": "90212341161308b914183288a57eef19",
+        "size": 5339564
     },
     "mame/nova2001.zip": {
         "fullpath": "mame/nova2001.zip",
@@ -5354,6 +5444,11 @@
         "md5": "1c46d3ccdf6575dfeef538d88c428102",
         "size": 74040
     },
+    "mame/plumppop.zip": {
+        "fullpath": "mame/plumppop.zip",
+        "md5": "194966eacbb14d40a5fab1d2dace88b9",
+        "size": 223700
+    },
     "mame/plusalph.zip": {
         "fullpath": "mame/plusalph.zip",
         "md5": "7f936d4d34914b2b9b0577b5e1828174",
@@ -5419,6 +5514,11 @@
         "md5": "61c647062dac784b6c3055999ca5a0f9",
         "size": 60663
     },
+    "mame/popspops.zip": {
+        "fullpath": "mame/popspops.zip",
+        "md5": "38112904e914ff6c40e30cb61bac667e",
+        "size": 1926408
+    },
     "mame/pow.zip": {
         "fullpath": "mame/pow.zip",
         "md5": "2c01a7cf5e7041fe4abf4ac639569dad",
@@ -5428,6 +5528,11 @@
         "fullpath": "mame/powerdrv.zip",
         "md5": "3a1f0c2cb49a9b7aab4b9b0e41910b99",
         "size": 195303
+    },
+    "mame/powerins.zip": {
+        "fullpath": "mame/powerins.zip",
+        "md5": "657eab6d2a310b1912bcb80af3319f9e",
+        "size": 22322731
     },
     "mame/pprobe.zip": {
         "fullpath": "mame/pprobe.zip",
@@ -5503,6 +5608,11 @@
         "fullpath": "mame/puzlstar.zip",
         "md5": "d6fa7ea203466e67d7839f9d2780f5a0",
         "size": 6457821
+    },
+    "mame/puzlwrld.zip": {
+        "fullpath": "mame/puzlwrld.zip",
+        "md5": "64ba266f7b89e379a5d140e982526251",
+        "size": 600691
     },
     "mame/puzzli2.zip": {
         "fullpath": "mame/puzzli2.zip",
@@ -5878,6 +5988,11 @@
         "fullpath": "mame/s1945iii.zip",
         "md5": "dba81e46d809d9f1de0d163e759164eb",
         "size": 23547595
+    },
+    "mame/sabotenb.zip": {
+        "fullpath": "mame/sabotenb.zip",
+        "md5": "455b751e869fef1927277700d09aaa05",
+        "size": 4163102
     },
     "mame/sailormn.zip": {
         "fullpath": "mame/sailormn.zip",
@@ -6374,6 +6489,11 @@
         "md5": "60cc34a3e894b260b7d238bc6ae22e0c",
         "size": 10375
     },
+    "mame/spec2k.zip": {
+        "fullpath": "mame/spec2k.zip",
+        "md5": "0bc287196f302c01ef40c4f515e93005",
+        "size": 7880950
+    },
     "mame/spectar.zip": {
         "fullpath": "mame/spectar.zip",
         "md5": "3f3bbb2601b190fea46688ac72fdff2b",
@@ -6474,6 +6594,11 @@
         "md5": "8db4a621c4a176b730dd4bb347ba8075",
         "size": 1157741
     },
+    "mame/ssmissin.zip": {
+        "fullpath": "mame/ssmissin.zip",
+        "md5": "cc449c1d3e1f4d7952a559bcf68c66f7",
+        "size": 1032359
+    },
     "mame/ssoldier.zip": {
         "fullpath": "mame/ssoldier.zip",
         "md5": "0987b314e7163ef1feb66af646e20336",
@@ -6503,6 +6628,11 @@
         "fullpath": "mame/sstriker.zip",
         "md5": "d9674f02538b555ceb85ed826f613114",
         "size": 1795415
+    },
+    "mame/stagger1.zip": {
+        "fullpath": "mame/stagger1.zip",
+        "md5": "7b21779d852195e88009f029dd5bddaf",
+        "size": 5048085
     },
     "mame/starcas.zip": {
         "fullpath": "mame/starcas.zip",
@@ -6734,6 +6864,11 @@
         "md5": "7bbad1d01682dff5e206c43f88cc30ae",
         "size": 2534965
     },
+    "mame/tdragon2.zip": {
+        "fullpath": "mame/tdragon2.zip",
+        "md5": "08a1be8477e66898dc36db8416405280",
+        "size": 7010483
+    },
     "mame/techbowl.zip": {
         "fullpath": "mame/techbowl.zip",
         "md5": "23ddeaa3a6db839e6d5df75a085bbbba",
@@ -6788,6 +6923,11 @@
         "fullpath": "mame/tgm2.zip",
         "md5": "dc1df85a28bb1bb94e74cbd1217c379f",
         "size": 21085670
+    },
+    "mame/tharrier.zip": {
+        "fullpath": "mame/tharrier.zip",
+        "md5": "fa07e0daec8bd1330a9a07f0cf4d9086",
+        "size": 2620601
     },
     "mame/thayers.zip": {
         "fullpath": "mame/thayers.zip",
@@ -6924,6 +7064,11 @@
         "md5": "049a8b84ff09c985f9d06dd68d322072",
         "size": 445783
     },
+    "mame/tomagic.zip": {
+        "fullpath": "mame/tomagic.zip",
+        "md5": "1bdbf74dfd325e2c5560e7bcb834e639",
+        "size": 768569
+    },
     "mame/toobin.zip": {
         "fullpath": "mame/toobin.zip",
         "md5": "07334ee31b3e10087c8ab98fc971cd49",
@@ -7044,6 +7189,11 @@
         "md5": "a6c1a582865e4e10ce159f98aff389fd",
         "size": 8003389
     },
+    "mame/twinactn.zip": {
+        "fullpath": "mame/twinactn.zip",
+        "md5": "0e9fa55a94ff77990c0262c9a36e414e",
+        "size": 754338
+    },
     "mame/twinbee.zip": {
         "fullpath": "mame/twinbee.zip",
         "md5": "f555be6538ec53817bd30e2ea7a9429e",
@@ -7108,6 +7258,11 @@
         "fullpath": "mame/upndown.zip",
         "md5": "6b93cb3200e5a8b09f6a8ca1f37d8e49",
         "size": 85712
+    },
+    "mame/vandyke.zip": {
+        "fullpath": "mame/vandyke.zip",
+        "md5": "eb22d68ba816cc7c2559cf00cd609211",
+        "size": 2630301
     },
     "mame/vanguard.zip": {
         "fullpath": "mame/vanguard.zip",
