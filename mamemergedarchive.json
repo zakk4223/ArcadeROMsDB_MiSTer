@@ -2094,6 +2094,11 @@
         "md5": "c84daa05bf3bcd5faa3fac247068c7b0",
         "size": 68148
     },
+    "mame/banbam.zip": {
+        "fullpath": "mame/banbam.zip",
+        "md5": "19861ef2df81cb65ffd9203b51cd7f1e",
+        "size": 88938
+    },
     "mame/bankp.zip": {
         "fullpath": "mame/bankp.zip",
         "md5": "c9bc04042a050163fd741d12c960f6ab",
@@ -4154,6 +4159,11 @@
         "md5": "7ac619fe9224b527908039cfe78312b0",
         "size": 2493783
     },
+    "mame/ikki.zip": {
+        "fullpath": "mame/ikki.zip",
+        "md5": "5bd9e5ba82403cefb4d1395627072abc",
+        "size": 103452
+    },
     "mame/imgfight.zip": {
         "fullpath": "mame/imgfight.zip",
         "md5": "48e70e9236a03bf5cf1f836ff825761a",
@@ -4688,6 +4698,11 @@
         "fullpath": "mame/mario.zip",
         "md5": "53cb3cb8c5ff1ae1275929e157ef337b",
         "size": 221947
+    },
+    "mame/markham.zip": {
+        "fullpath": "mame/markham.zip",
+        "md5": "9d8730449cd01ca07852d71c40611ab2",
+        "size": 37047
     },
     "mame/mars.zip": {
         "fullpath": "mame/mars.zip",
