@@ -2369,6 +2369,11 @@
         "md5": "ee761bd58196edc6b05036b73ed09924",
         "size": 15479
     },
+    "mame/brain.zip": {
+        "fullpath": "mame/brain.zip",
+        "md5": "e363c6dc802a10d78bfa7de2a31e227a",
+        "size": 92798
+    },
     "mame/brival.zip": {
         "fullpath": "mame/brival.zip",
         "md5": "d39fd33f2d27e314041f1b60faa218e3",
@@ -2633,6 +2638,11 @@
         "fullpath": "mame/choko.zip",
         "md5": "a4035b1609cd04e33a5ad1ca64980c7e",
         "size": 9680816
+    },
+    "mame/choplift.zip": {
+        "fullpath": "mame/choplift.zip",
+        "md5": "36b529f30e00a70236af835b41fffb4e",
+        "size": 198449
     },
     "mame/chukatai.zip": {
         "fullpath": "mame/chukatai.zip",
@@ -2968,6 +2978,11 @@
         "fullpath": "mame/czeroize.zip",
         "md5": "9b6a793924475b77409b9a756b28859c",
         "size": 25175
+    },
+    "mame/dakkochn.zip": {
+        "fullpath": "mame/dakkochn.zip",
+        "md5": "de2514cdcce7ca04922faaeaba15af4f",
+        "size": 127557
     },
     "mame/danchih.zip": {
         "fullpath": "mame/danchih.zip",
@@ -3749,6 +3764,11 @@
         "md5": "127167553a4d86415d6b6b84af1c1689",
         "size": 191054
     },
+    "mame/gardia.zip": {
+        "fullpath": "mame/gardia.zip",
+        "md5": "466219ed7897ebc4e27e90924142369b",
+        "size": 231785
+    },
     "mame/gaunt2.zip": {
         "fullpath": "mame/gaunt2.zip",
         "md5": "e3b273fe91a0a34c3dab13781cb4205b",
@@ -4153,6 +4173,11 @@
         "fullpath": "mame/hustle.zip",
         "md5": "97a3a5bc7a103f17af199d8eb276b998",
         "size": 2919
+    },
+    "mame/hvymetal.zip": {
+        "fullpath": "mame/hvymetal.zip",
+        "md5": "f5b251f6c24b3d21939ce71658f99fd7",
+        "size": 149752
     },
     "mame/hvysmsh.zip": {
         "fullpath": "mame/hvysmsh.zip",
@@ -6309,6 +6334,11 @@
         "md5": "061db5b650e742017af11c9dfa487ad3",
         "size": 51971
     },
+    "mame/shtngmst.zip": {
+        "fullpath": "mame/shtngmst.zip",
+        "md5": "3b61647951b98dffb40c54966b3ce742",
+        "size": 168581
+    },
     "mame/shtrider.zip": {
         "fullpath": "mame/shtrider.zip",
         "md5": "70cbb4dcc2511e717f31329e86cd9730",
@@ -7134,6 +7164,11 @@
         "md5": "049a8b84ff09c985f9d06dd68d322072",
         "size": 445783
     },
+    "mame/tokisens.zip": {
+        "fullpath": "mame/tokisens.zip",
+        "md5": "427a6e372185bc86e6ae4b8641a71383",
+        "size": 171675
+    },
     "mame/tomagic.zip": {
         "fullpath": "mame/tomagic.zip",
         "md5": "1bdbf74dfd325e2c5560e7bcb834e639",
@@ -7298,6 +7333,11 @@
         "fullpath": "mame/uccops.zip",
         "md5": "b92be4f07d8de316e231a98797dccb72",
         "size": 7662119
+    },
+    "mame/ufosensi.zip": {
+        "fullpath": "mame/ufosensi.zip",
+        "md5": "5cda331be6b037f4201c36058e912c55",
+        "size": 281737
     },
     "mame/ultracin.zip": {
         "fullpath": "mame/ultracin.zip",
@@ -7508,6 +7548,11 @@
         "fullpath": "mame/wb3.zip",
         "md5": "086623c691efe91cbd6bc8c6b908f76a",
         "size": 1719285
+    },
+    "mame/wbml.zip": {
+        "fullpath": "mame/wbml.zip",
+        "md5": "e2835052c18effebf546fec85add7f30",
+        "size": 1222077
     },
     "mame/wboy.zip": {
         "fullpath": "mame/wboy.zip",
