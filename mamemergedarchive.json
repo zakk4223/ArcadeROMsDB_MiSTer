@@ -2129,6 +2129,11 @@
         "md5": "2774cdbf03162a676b7547b6f8d6529e",
         "size": 9709097
     },
+    "mame/batsugun.zip": {
+        "fullpath": "mame/batsugun.zip",
+        "md5": "759d120801d19d2ed8ce330f35a48493",
+        "size": 5745057
+    },
     "mame/battroad.zip": {
         "fullpath": "mame/battroad.zip",
         "md5": "f2cddb64b2a991af538da95109b32147",
@@ -3254,6 +3259,11 @@
         "md5": "f7430b84d431e1652a7f76561d3f57d6",
         "size": 45904
     },
+    "mame/dogyuun.zip": {
+        "fullpath": "mame/dogyuun.zip",
+        "md5": "2104c7aafb752b746417072abcc0ebd5",
+        "size": 14180014
+    },
     "mame/dokaben.zip": {
         "fullpath": "mame/dokaben.zip",
         "md5": "93e491fd9e751851b975cc9de08e2209",
@@ -3629,6 +3639,11 @@
         "md5": "8ea2b1c186af5565beb58bd457e2995a",
         "size": 213156
     },
+    "mame/fixeight.zip": {
+        "fullpath": "mame/fixeight.zip",
+        "md5": "ed0a0f98acb76e84871f1dd7ebf14067",
+        "size": 2960910
+    },
     "mame/flashgal.zip": {
         "fullpath": "mame/flashgal.zip",
         "md5": "c6570443098d6a03985ccd04b78a455c",
@@ -3809,6 +3824,11 @@
         "md5": "321baed3315ec62b8b82776122a641be",
         "size": 3711209
     },
+    "mame/ghox.zip": {
+        "fullpath": "mame/ghox.zip",
+        "md5": "aa39703fba66e411eee5d676ee051cc8",
+        "size": 681371
+    },
     "mame/gigandes.zip": {
         "fullpath": "mame/gigandes.zip",
         "md5": "b6a8887c06bec5a6f9a530e53e473262",
@@ -3918,6 +3938,11 @@
         "fullpath": "mame/gridiron.zip",
         "md5": "11b1118ef4c2bb275ab44f3d1a241ccc",
         "size": 145486
+    },
+    "mame/grindstm.zip": {
+        "fullpath": "mame/grindstm.zip",
+        "md5": "b6e27f808f3dde7749c883201b2d65f9",
+        "size": 1421667
     },
     "mame/grobda.zip": {
         "fullpath": "mame/grobda.zip",
@@ -4388,6 +4413,11 @@
         "fullpath": "mame/kazan.zip",
         "md5": "398b1f45c603ba410f9c64f9212a66b1",
         "size": 2357457
+    },
+    "mame/kbash.zip": {
+        "fullpath": "mame/kbash.zip",
+        "md5": "41fec70c70ca73ca1ecbfdc815e5f2f4",
+        "size": 6682794
     },
     "mame/kchamp.zip": {
         "fullpath": "mame/kchamp.zip",
