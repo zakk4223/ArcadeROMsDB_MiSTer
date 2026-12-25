@@ -2399,6 +2399,11 @@
         "md5": "b384af5e16986590a0e2a6456aff16ae",
         "size": 2041743
     },
+    "mame/bshark.zip": {
+        "fullpath": "mame/bshark.zip",
+        "md5": "93040206788b9fe93f864a5f04466ff6",
+        "size": 2788703
+    },
     "mame/btime.zip": {
         "fullpath": "mame/btime.zip",
         "md5": "99723a27193ec8ca3c69dfcd40005889",
@@ -3048,6 +3053,11 @@
         "fullpath": "mame/darkseal.zip",
         "md5": "40be8cddb8f9f98daddf23834411bd12",
         "size": 1658520
+    },
+    "mame/dblaxle.zip": {
+        "fullpath": "mame/dblaxle.zip",
+        "md5": "2da28bb581bca4ebc01286e7c7f98933",
+        "size": 7758369
     },
     "mame/dblewing.zip": {
         "fullpath": "mame/dblewing.zip",
@@ -5829,6 +5839,11 @@
         "md5": "74b3aa77063f9a380329c4c1fcfb5fd6",
         "size": 1569504
     },
+    "mame/racingb.zip": {
+        "fullpath": "mame/racingb.zip",
+        "md5": "eddb6e65bc933e5c952072f102dca9cd",
+        "size": 3731919
+    },
     "mame/radarscp.zip": {
         "fullpath": "mame/radarscp.zip",
         "md5": "f1d1de35f87dff21ef6a3ad022da77e7",
@@ -6183,6 +6198,11 @@
         "fullpath": "mame/schaser.zip",
         "md5": "73ec1bead941a06230adec21f325b0e9",
         "size": 50980
+    },
+    "mame/sci.zip": {
+        "fullpath": "mame/sci.zip",
+        "md5": "a53dc329c55b9f0ae6a8f48d525a6c47",
+        "size": 4770815
     },
     "mame/scobra.zip": {
         "fullpath": "mame/scobra.zip",
