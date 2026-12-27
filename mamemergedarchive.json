@@ -1914,6 +1914,11 @@
         "md5": "8047da908f7cea0d072236f2d0cb1587",
         "size": 5235972
     },
+    "mame/argus.zip": {
+        "fullpath": "mame/argus.zip",
+        "md5": "fdbeee137fe5a6f55922691e9e05d169",
+        "size": 160182
+    },
     "mame/arkanoid.zip": {
         "fullpath": "mame/arkanoid.zip",
         "md5": "2a27bfc2bd8e70274d82cada76a53bb5",
